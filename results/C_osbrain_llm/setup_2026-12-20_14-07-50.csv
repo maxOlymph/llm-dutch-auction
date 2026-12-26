@@ -1,0 +1,4 @@
+Merchant,Preference,Budget,Personality,Strategy,Model
+1,H,100,cautious,llm,claude-haiku-5-5
+2,H,100,greedy,llm,claude-haiku-5-5
+3,S,100,preference,llm,claude-haiku-5-5

@@ -1,0 +1,7 @@
+Merchant,Preference,Budget,Personality,Strategy,Model
+1,S,60,cautious,rules,
+2,S,140,greedy,rules,
+3,T,60,preference,rules,
+4,T,140,cautious,rules,
+5,S,60,greedy,rules,
+6,T,140,preference,rules,

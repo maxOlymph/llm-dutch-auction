@@ -1,0 +1,9 @@
+Experiment,fish,sold,price_ratio,rounds
+A_osbrain_rules,48,0.812,0.559,6.104
+B_langgraph_rules,48,0.854,0.547,6.062
+C_osbrain_llm,19,0.684,0.723,5.316
+D_langgraph_llm,29,0.69,0.657,5.724
+E_budgets_rules,48,1.0,0.633,4.75
+F_big_rules,98,0.806,0.543,6.255
+G_budgets_llm,9,1.0,0.966,1.333
+H_langgraph_hybrid,29,0.862,0.557,5.897

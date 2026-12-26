@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+*.key
+
+# System and editors
+.DS_Store
+.vscode/
+.idea/
+
+# Loose runs (the experiments of the report live in results/<experiment>/)
+results/*.csv

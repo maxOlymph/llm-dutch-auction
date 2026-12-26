@@ -1,0 +1,6 @@
+osbrain>=0.6.5
+langgraph>=1,<2
+anthropic
+requests
+pandas
+matplotlib

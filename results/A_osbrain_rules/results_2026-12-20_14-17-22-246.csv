@@ -1,0 +1,4 @@
+Merchant,Personality,Preference,Budget,Spent,Remaining,H,S,T,Fish,Complete,Preferred,Score
+1,cautious,S,100,100,0,1,2,1,4,1,2,19
+2,greedy,S,100,100,0,0,2,0,2,0,2,7
+3,preference,T,100,65,35,0,0,1,1,0,1,4

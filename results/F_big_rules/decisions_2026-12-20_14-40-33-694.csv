@@ -1,0 +1,751 @@
+Merchant,Product,Type,Price,Action,Source,Latency,Tokens,Reason
+1,1,T,81,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+2,1,T,81,WAIT,rules,0.0,0,greedy: price at 100% of start > 90%.
+3,1,T,81,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,1,T,81,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,1,T,81,WAIT,rules,0.0,0,greedy: price at 100% of start > 90%.
+6,1,T,81,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+1,1,T,73,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+2,1,T,73,WAIT,rules,0.0,0,greedy: price at 90% of start > 90%.
+3,1,T,73,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,1,T,73,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,1,T,73,WAIT,rules,0.0,0,greedy: price at 90% of start > 90%.
+6,1,T,73,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+1,1,T,65,WAIT,rules,0.0,0,cautious: price at 80% of start > 55%.
+2,1,T,65,BUY,rules,0.0,0,greedy: price at 80% of start <= 90% (missing type).
+3,1,T,65,WAIT,rules,0.0,0,preference: price at 80% of start > 55%.
+4,1,T,65,WAIT,rules,0.0,0,cautious: price at 80% of start > 55%.
+5,1,T,65,BUY,rules,0.0,0,greedy: price at 80% of start <= 90% (missing type).
+6,1,T,65,BUY,rules,0.0,0,preference: price at 80% of start <= 85% (missing type).
+1,7,T,72,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+2,7,T,72,WAIT,rules,0.0,0,Cannot afford 72 (available 35).
+3,7,T,72,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,7,T,72,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,7,T,72,WAIT,rules,0.0,0,greedy: price at 100% of start > 90%.
+6,7,T,72,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+1,7,T,65,WAIT,rules,0.0,0,cautious: price at 90% of start > 55%.
+2,7,T,65,WAIT,rules,0.0,0,Cannot afford 65 (available 35).
+3,7,T,65,WAIT,rules,0.0,0,preference: price at 90% of start > 55%.
+4,7,T,65,WAIT,rules,0.0,0,cautious: price at 90% of start > 55%.
+5,7,T,65,WAIT,rules,0.0,0,greedy: price at 90% of start > 90%.
+6,7,T,65,WAIT,rules,0.0,0,preference: price at 90% of start > 85%.
+1,7,T,58,WAIT,rules,0.0,0,cautious: price at 81% of start > 55%.
+2,7,T,58,WAIT,rules,0.0,0,Cannot afford 58 (available 35).
+3,7,T,58,WAIT,rules,0.0,0,preference: price at 81% of start > 55%.
+4,7,T,58,WAIT,rules,0.0,0,cautious: price at 81% of start > 55%.
+5,7,T,58,BUY,rules,0.0,0,greedy: price at 81% of start <= 90% (missing type).
+6,7,T,58,BUY,rules,0.0,0,preference: price at 81% of start <= 85% (missing type).
+1,13,T,87,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+2,13,T,87,WAIT,rules,0.0,0,Cannot afford 87 (available 35).
+3,13,T,87,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,13,T,87,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,13,T,87,WAIT,rules,0.0,0,greedy: price at 100% of start > 90%.
+6,13,T,87,WAIT,rules,0.0,0,Cannot afford 87 (available 42).
+1,13,T,78,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+2,13,T,78,WAIT,rules,0.0,0,Cannot afford 78 (available 35).
+3,13,T,78,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,13,T,78,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,13,T,78,BUY,rules,0.0,0,greedy: price at 90% of start <= 90% (missing type).
+6,13,T,78,WAIT,rules,0.0,0,Cannot afford 78 (available 42).
+1,2,T,79,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+2,2,T,79,WAIT,rules,0.0,0,Cannot afford 79 (available 35).
+3,2,T,79,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,2,T,79,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,2,T,79,WAIT,rules,0.0,0,Cannot afford 79 (available 22).
+6,2,T,79,WAIT,rules,0.0,0,Cannot afford 79 (available 42).
+1,2,T,71,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+2,2,T,71,WAIT,rules,0.0,0,Cannot afford 71 (available 35).
+3,2,T,71,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,2,T,71,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,2,T,71,WAIT,rules,0.0,0,Cannot afford 71 (available 22).
+6,2,T,71,WAIT,rules,0.0,0,Cannot afford 71 (available 42).
+1,2,T,63,WAIT,rules,0.0,0,cautious: price at 80% of start > 55%.
+2,2,T,63,WAIT,rules,0.0,0,Cannot afford 63 (available 35).
+3,2,T,63,WAIT,rules,0.0,0,preference: price at 80% of start > 55%.
+4,2,T,63,WAIT,rules,0.0,0,cautious: price at 80% of start > 55%.
+5,2,T,63,WAIT,rules,0.0,0,Cannot afford 63 (available 22).
+6,2,T,63,WAIT,rules,0.0,0,Cannot afford 63 (available 42).
+1,2,T,55,WAIT,rules,0.0,0,cautious: price at 70% of start > 55%.
+2,2,T,55,WAIT,rules,0.0,0,Cannot afford 55 (available 35).
+3,2,T,55,WAIT,rules,0.0,0,preference: price at 70% of start > 55%.
+4,2,T,55,WAIT,rules,0.0,0,cautious: price at 70% of start > 55%.
+5,2,T,55,WAIT,rules,0.0,0,Cannot afford 55 (available 22).
+6,2,T,55,WAIT,rules,0.0,0,Cannot afford 55 (available 42).
+1,2,T,47,WAIT,rules,0.0,0,cautious: price at 59% of start > 55%.
+2,2,T,47,WAIT,rules,0.0,0,Cannot afford 47 (available 35).
+3,2,T,47,WAIT,rules,0.0,0,preference: price at 59% of start > 55%.
+4,2,T,47,WAIT,rules,0.0,0,cautious: price at 59% of start > 55%.
+5,2,T,47,WAIT,rules,0.0,0,Cannot afford 47 (available 22).
+6,2,T,47,WAIT,rules,0.0,0,Cannot afford 47 (available 42).
+1,2,T,39,BUY,rules,0.0,0,cautious: price at 49% of start <= 55% (missing type).
+2,2,T,39,WAIT,rules,0.0,0,Cannot afford 39 (available 35).
+3,2,T,39,BUY,rules,0.0,0,preference: price at 49% of start <= 55% (missing type).
+4,2,T,39,BUY,rules,0.0,0,cautious: price at 49% of start <= 55% (missing type).
+5,2,T,39,WAIT,rules,0.0,0,Cannot afford 39 (available 22).
+6,2,T,39,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+1,8,S,64,WAIT,rules,0.0,0,Cannot afford 64 (available 61).
+2,8,S,64,WAIT,rules,0.0,0,Cannot afford 64 (available 35).
+3,8,S,64,WAIT,rules,0.0,0,Keeping 73 for the types still missing.
+4,8,S,64,WAIT,rules,0.0,0,Keeping 73 for the types still missing.
+5,8,S,64,WAIT,rules,0.0,0,Cannot afford 64 (available 22).
+6,8,S,64,WAIT,rules,0.0,0,Cannot afford 64 (available 42).
+1,8,S,58,WAIT,rules,0.0,0,Keeping 13 for the types still missing.
+2,8,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 35).
+3,8,S,58,WAIT,rules,0.0,0,Keeping 73 for the types still missing.
+4,8,S,58,WAIT,rules,0.0,0,Keeping 73 for the types still missing.
+5,8,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 22).
+6,8,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 42).
+1,8,S,52,WAIT,rules,0.0,0,Keeping 13 for the types still missing.
+2,8,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 35).
+3,8,S,52,WAIT,rules,0.0,0,Keeping 73 for the types still missing.
+4,8,S,52,WAIT,rules,0.0,0,Keeping 73 for the types still missing.
+5,8,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 22).
+6,8,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 42).
+1,8,S,46,WAIT,rules,0.0,0,cautious: price at 72% of start > 55%.
+2,8,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 35).
+3,8,S,46,WAIT,rules,0.0,0,Keeping 73 for the types still missing.
+4,8,S,46,WAIT,rules,0.0,0,Keeping 73 for the types still missing.
+5,8,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 22).
+6,8,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 42).
+1,8,S,40,WAIT,rules,0.0,0,cautious: price at 62% of start > 55%.
+2,8,S,40,WAIT,rules,0.0,0,Cannot afford 40 (available 35).
+3,8,S,40,WAIT,rules,0.0,0,Keeping 73 for the types still missing.
+4,8,S,40,WAIT,rules,0.0,0,Keeping 73 for the types still missing.
+5,8,S,40,WAIT,rules,0.0,0,Cannot afford 40 (available 22).
+6,8,S,40,WAIT,rules,0.0,0,Keeping 13 for the types still missing.
+1,8,S,34,BUY,rules,0.0,0,cautious: price at 53% of start <= 55% (missing type).
+2,8,S,34,BUY,rules,0.0,0,greedy: price at 53% of start <= 90% (missing type).
+3,8,S,34,WAIT,rules,0.0,0,Keeping 73 for the types still missing.
+4,8,S,34,WAIT,rules,0.0,0,Keeping 73 for the types still missing.
+5,8,S,34,WAIT,rules,0.0,0,Cannot afford 34 (available 22).
+6,8,S,34,WAIT,rules,0.0,0,Keeping 13 for the types still missing.
+1,14,H,45,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,14,H,45,WAIT,rules,0.0,0,Cannot afford 45 (available 1).
+3,14,H,45,WAIT,rules,0.0,0,Keeping 94 for the types still missing.
+4,14,H,45,WAIT,rules,0.0,0,Keeping 94 for the types still missing.
+5,14,H,45,WAIT,rules,0.0,0,Cannot afford 45 (available 22).
+6,14,H,45,WAIT,rules,0.0,0,Cannot afford 45 (available 42).
+1,14,H,41,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,14,H,41,WAIT,rules,0.0,0,Cannot afford 41 (available 1).
+3,14,H,41,WAIT,rules,0.0,0,Keeping 94 for the types still missing.
+4,14,H,41,WAIT,rules,0.0,0,Keeping 94 for the types still missing.
+5,14,H,41,WAIT,rules,0.0,0,Cannot afford 41 (available 22).
+6,14,H,41,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,14,H,37,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,14,H,37,WAIT,rules,0.0,0,Cannot afford 37 (available 1).
+3,14,H,37,WAIT,rules,0.0,0,Keeping 94 for the types still missing.
+4,14,H,37,WAIT,rules,0.0,0,Keeping 94 for the types still missing.
+5,14,H,37,WAIT,rules,0.0,0,Cannot afford 37 (available 22).
+6,14,H,37,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,14,H,33,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,14,H,33,WAIT,rules,0.0,0,Cannot afford 33 (available 1).
+3,14,H,33,WAIT,rules,0.0,0,Keeping 94 for the types still missing.
+4,14,H,33,WAIT,rules,0.0,0,Keeping 94 for the types still missing.
+5,14,H,33,WAIT,rules,0.0,0,Cannot afford 33 (available 22).
+6,14,H,33,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,14,H,29,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,14,H,29,WAIT,rules,0.0,0,Cannot afford 29 (available 1).
+3,14,H,29,WAIT,rules,0.0,0,Keeping 94 for the types still missing.
+4,14,H,29,WAIT,rules,0.0,0,Keeping 94 for the types still missing.
+5,14,H,29,WAIT,rules,0.0,0,Cannot afford 29 (available 22).
+6,14,H,29,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,14,H,25,WAIT,rules,0.0,0,cautious: price at 56% of start > 55%.
+2,14,H,25,WAIT,rules,0.0,0,Cannot afford 25 (available 1).
+3,14,H,25,WAIT,rules,0.0,0,Keeping 94 for the types still missing.
+4,14,H,25,WAIT,rules,0.0,0,Keeping 94 for the types still missing.
+5,14,H,25,WAIT,rules,0.0,0,Cannot afford 25 (available 22).
+6,14,H,25,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,14,H,21,BUY,rules,0.0,0,cautious: price at 47% of start <= 55% (missing type).
+2,14,H,21,WAIT,rules,0.0,0,Cannot afford 21 (available 1).
+3,14,H,21,WAIT,rules,0.0,0,Keeping 94 for the types still missing.
+4,14,H,21,WAIT,rules,0.0,0,Keeping 94 for the types still missing.
+5,14,H,21,BUY,rules,0.0,0,greedy: price at 47% of start <= 90% (missing type).
+6,14,H,21,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,3,T,68,WAIT,rules,0.0,0,Cannot afford 68 (available 40).
+2,3,T,68,WAIT,rules,0.0,0,Cannot afford 68 (available 1).
+3,3,T,68,WAIT,rules,0.0,0,Keeping 55 for the types still missing.
+4,3,T,68,WAIT,rules,0.0,0,Keeping 55 for the types still missing.
+5,3,T,68,WAIT,rules,0.0,0,Cannot afford 68 (available 22).
+6,3,T,68,WAIT,rules,0.0,0,Cannot afford 68 (available 42).
+1,3,T,61,WAIT,rules,0.0,0,Cannot afford 61 (available 40).
+2,3,T,61,WAIT,rules,0.0,0,Cannot afford 61 (available 1).
+3,3,T,61,WAIT,rules,0.0,0,Keeping 55 for the types still missing.
+4,3,T,61,WAIT,rules,0.0,0,Keeping 55 for the types still missing.
+5,3,T,61,WAIT,rules,0.0,0,Cannot afford 61 (available 22).
+6,3,T,61,WAIT,rules,0.0,0,Cannot afford 61 (available 42).
+1,3,T,54,WAIT,rules,0.0,0,Cannot afford 54 (available 40).
+2,3,T,54,WAIT,rules,0.0,0,Cannot afford 54 (available 1).
+3,3,T,54,WAIT,rules,0.0,0,Keeping 55 for the types still missing.
+4,3,T,54,WAIT,rules,0.0,0,Keeping 55 for the types still missing.
+5,3,T,54,WAIT,rules,0.0,0,Cannot afford 54 (available 22).
+6,3,T,54,WAIT,rules,0.0,0,Cannot afford 54 (available 42).
+1,3,T,47,WAIT,rules,0.0,0,Cannot afford 47 (available 40).
+2,3,T,47,WAIT,rules,0.0,0,Cannot afford 47 (available 1).
+3,3,T,47,WAIT,rules,0.0,0,Keeping 55 for the types still missing.
+4,3,T,47,WAIT,rules,0.0,0,Keeping 55 for the types still missing.
+5,3,T,47,WAIT,rules,0.0,0,Cannot afford 47 (available 22).
+6,3,T,47,WAIT,rules,0.0,0,Cannot afford 47 (available 42).
+1,3,T,40,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,3,T,40,WAIT,rules,0.0,0,Cannot afford 40 (available 1).
+3,3,T,40,WAIT,rules,0.0,0,preference: price at 59% of start > 55%.
+4,3,T,40,WAIT,rules,0.0,0,cautious: price at 59% of start > 55%.
+5,3,T,40,WAIT,rules,0.0,0,Cannot afford 40 (available 22).
+6,3,T,40,WAIT,rules,0.0,0,Keeping 55 for the types still missing.
+1,3,T,33,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,3,T,33,WAIT,rules,0.0,0,Cannot afford 33 (available 1).
+3,3,T,33,BUY,rules,0.0,0,preference: price at 49% of start <= 55% (missing type).
+4,3,T,33,BUY,rules,0.0,0,cautious: price at 49% of start <= 55% (missing type).
+5,3,T,33,WAIT,rules,0.0,0,Cannot afford 33 (available 22).
+6,3,T,33,WAIT,rules,0.0,0,Keeping 55 for the types still missing.
+1,9,H,36,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,9,H,36,WAIT,rules,0.0,0,Cannot afford 36 (available 1).
+3,9,H,36,WAIT,rules,0.0,0,Keeping 89 for the types still missing.
+4,9,H,36,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+5,9,H,36,WAIT,rules,0.0,0,Cannot afford 36 (available 22).
+6,9,H,36,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,9,H,32,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,9,H,32,WAIT,rules,0.0,0,Cannot afford 32 (available 1).
+3,9,H,32,WAIT,rules,0.0,0,Keeping 89 for the types still missing.
+4,9,H,32,WAIT,rules,0.0,0,cautious: price at 89% of start > 55%.
+5,9,H,32,WAIT,rules,0.0,0,Cannot afford 32 (available 22).
+6,9,H,32,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,9,H,28,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,9,H,28,WAIT,rules,0.0,0,Cannot afford 28 (available 1).
+3,9,H,28,WAIT,rules,0.0,0,Keeping 89 for the types still missing.
+4,9,H,28,WAIT,rules,0.0,0,cautious: price at 78% of start > 55%.
+5,9,H,28,WAIT,rules,0.0,0,Cannot afford 28 (available 22).
+6,9,H,28,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,9,H,24,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,9,H,24,WAIT,rules,0.0,0,Cannot afford 24 (available 1).
+3,9,H,24,WAIT,rules,0.0,0,Keeping 89 for the types still missing.
+4,9,H,24,WAIT,rules,0.0,0,cautious: price at 67% of start > 55%.
+5,9,H,24,WAIT,rules,0.0,0,Cannot afford 24 (available 22).
+6,9,H,24,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,9,H,20,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,9,H,20,WAIT,rules,0.0,0,Cannot afford 20 (available 1).
+3,9,H,20,WAIT,rules,0.0,0,Keeping 89 for the types still missing.
+4,9,H,20,WAIT,rules,0.0,0,cautious: price at 56% of start > 55%.
+5,9,H,20,BUY,rules,0.0,0,greedy: price at 56% of start <= 90% (missing type).
+6,9,H,20,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,15,H,40,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,15,H,40,WAIT,rules,0.0,0,Cannot afford 40 (available 1).
+3,15,H,40,WAIT,rules,0.0,0,Keeping 89 for the types still missing.
+4,15,H,40,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+5,15,H,40,WAIT,rules,0.0,0,Cannot afford 40 (available 2).
+6,15,H,40,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,15,H,36,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,15,H,36,WAIT,rules,0.0,0,Cannot afford 36 (available 1).
+3,15,H,36,WAIT,rules,0.0,0,Keeping 89 for the types still missing.
+4,15,H,36,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+5,15,H,36,WAIT,rules,0.0,0,Cannot afford 36 (available 2).
+6,15,H,36,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,15,H,32,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,15,H,32,WAIT,rules,0.0,0,Cannot afford 32 (available 1).
+3,15,H,32,WAIT,rules,0.0,0,Keeping 89 for the types still missing.
+4,15,H,32,WAIT,rules,0.0,0,cautious: price at 80% of start > 55%.
+5,15,H,32,WAIT,rules,0.0,0,Cannot afford 32 (available 2).
+6,15,H,32,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,15,H,28,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,15,H,28,WAIT,rules,0.0,0,Cannot afford 28 (available 1).
+3,15,H,28,WAIT,rules,0.0,0,Keeping 89 for the types still missing.
+4,15,H,28,WAIT,rules,0.0,0,cautious: price at 70% of start > 55%.
+5,15,H,28,WAIT,rules,0.0,0,Cannot afford 28 (available 2).
+6,15,H,28,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,15,H,24,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,15,H,24,WAIT,rules,0.0,0,Cannot afford 24 (available 1).
+3,15,H,24,WAIT,rules,0.0,0,Keeping 89 for the types still missing.
+4,15,H,24,WAIT,rules,0.0,0,cautious: price at 60% of start > 55%.
+5,15,H,24,WAIT,rules,0.0,0,Cannot afford 24 (available 2).
+6,15,H,24,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,15,H,20,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+2,15,H,20,WAIT,rules,0.0,0,Cannot afford 20 (available 1).
+3,15,H,20,WAIT,rules,0.0,0,Keeping 89 for the types still missing.
+4,15,H,20,BUY,rules,0.0,0,cautious: price at 50% of start <= 55% (missing type).
+5,15,H,20,WAIT,rules,0.0,0,Cannot afford 20 (available 2).
+6,15,H,20,WAIT,rules,0.0,0,Keeping 34 for the types still missing.
+1,4,S,61,WAIT,rules,0.0,0,Cannot afford 61 (available 40).
+2,4,S,61,WAIT,rules,0.0,0,Cannot afford 61 (available 1).
+3,4,S,61,WAIT,rules,0.0,0,Keeping 75 for the types still missing.
+4,4,S,61,WAIT,rules,0.0,0,Cannot afford 61 (available 47).
+5,4,S,61,WAIT,rules,0.0,0,Cannot afford 61 (available 2).
+6,4,S,61,WAIT,rules,0.0,0,Cannot afford 61 (available 42).
+1,4,S,55,WAIT,rules,0.0,0,Cannot afford 55 (available 40).
+2,4,S,55,WAIT,rules,0.0,0,Cannot afford 55 (available 1).
+3,4,S,55,WAIT,rules,0.0,0,Keeping 75 for the types still missing.
+4,4,S,55,WAIT,rules,0.0,0,Cannot afford 55 (available 47).
+5,4,S,55,WAIT,rules,0.0,0,Cannot afford 55 (available 2).
+6,4,S,55,WAIT,rules,0.0,0,Cannot afford 55 (available 42).
+1,4,S,49,WAIT,rules,0.0,0,Cannot afford 49 (available 40).
+2,4,S,49,WAIT,rules,0.0,0,Cannot afford 49 (available 1).
+3,4,S,49,WAIT,rules,0.0,0,Keeping 75 for the types still missing.
+4,4,S,49,WAIT,rules,0.0,0,Cannot afford 49 (available 47).
+5,4,S,49,WAIT,rules,0.0,0,Cannot afford 49 (available 2).
+6,4,S,49,WAIT,rules,0.0,0,Cannot afford 49 (available 42).
+1,4,S,43,WAIT,rules,0.0,0,Cannot afford 43 (available 40).
+2,4,S,43,WAIT,rules,0.0,0,Cannot afford 43 (available 1).
+3,4,S,43,WAIT,rules,0.0,0,Keeping 75 for the types still missing.
+4,4,S,43,WAIT,rules,0.0,0,cautious: price at 70% of start > 55%.
+5,4,S,43,WAIT,rules,0.0,0,Cannot afford 43 (available 2).
+6,4,S,43,WAIT,rules,0.0,0,Cannot afford 43 (available 42).
+1,4,S,37,WAIT,rules,0.0,0,cautious: price at 61% of start > 55%.
+2,4,S,37,WAIT,rules,0.0,0,Cannot afford 37 (available 1).
+3,4,S,37,WAIT,rules,0.0,0,Keeping 75 for the types still missing.
+4,4,S,37,WAIT,rules,0.0,0,cautious: price at 61% of start > 55%.
+5,4,S,37,WAIT,rules,0.0,0,Cannot afford 37 (available 2).
+6,4,S,37,WAIT,rules,0.0,0,Keeping 20 for the types still missing.
+1,4,S,31,BUY,rules,0.0,0,cautious: price at 51% of start <= 55% (missing type).
+2,4,S,31,WAIT,rules,0.0,0,Cannot afford 31 (available 1).
+3,4,S,31,WAIT,rules,0.0,0,Keeping 75 for the types still missing.
+4,4,S,31,BUY,rules,0.0,0,cautious: price at 51% of start <= 55% (missing type).
+5,4,S,31,WAIT,rules,0.0,0,Cannot afford 31 (available 2).
+6,4,S,31,WAIT,rules,0.0,0,Keeping 20 for the types still missing.
+1,10,H,38,WAIT,rules,0.0,0,Cannot afford 38 (available 9).
+2,10,H,38,WAIT,rules,0.0,0,Cannot afford 38 (available 1).
+3,10,H,38,WAIT,rules,0.0,0,Keeping 87 for the types still missing.
+4,10,H,38,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,10,H,38,WAIT,rules,0.0,0,Cannot afford 38 (available 2).
+6,10,H,38,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+1,10,H,34,WAIT,rules,0.0,0,Cannot afford 34 (available 9).
+2,10,H,34,WAIT,rules,0.0,0,Cannot afford 34 (available 1).
+3,10,H,34,WAIT,rules,0.0,0,Keeping 87 for the types still missing.
+4,10,H,34,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,10,H,34,WAIT,rules,0.0,0,Cannot afford 34 (available 2).
+6,10,H,34,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+1,10,H,30,WAIT,rules,0.0,0,Cannot afford 30 (available 9).
+2,10,H,30,WAIT,rules,0.0,0,Cannot afford 30 (available 1).
+3,10,H,30,WAIT,rules,0.0,0,Keeping 87 for the types still missing.
+4,10,H,30,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,10,H,30,WAIT,rules,0.0,0,Cannot afford 30 (available 2).
+6,10,H,30,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+1,10,H,26,WAIT,rules,0.0,0,Cannot afford 26 (available 9).
+2,10,H,26,WAIT,rules,0.0,0,Cannot afford 26 (available 1).
+3,10,H,26,WAIT,rules,0.0,0,Keeping 87 for the types still missing.
+4,10,H,26,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,10,H,26,WAIT,rules,0.0,0,Cannot afford 26 (available 2).
+6,10,H,26,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+1,10,H,22,WAIT,rules,0.0,0,Cannot afford 22 (available 9).
+2,10,H,22,WAIT,rules,0.0,0,Cannot afford 22 (available 1).
+3,10,H,22,WAIT,rules,0.0,0,Keeping 87 for the types still missing.
+4,10,H,22,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,10,H,22,WAIT,rules,0.0,0,Cannot afford 22 (available 2).
+6,10,H,22,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+1,10,H,18,WAIT,rules,0.0,0,Cannot afford 18 (available 9).
+2,10,H,18,WAIT,rules,0.0,0,Cannot afford 18 (available 1).
+3,10,H,18,WAIT,rules,0.0,0,Keeping 87 for the types still missing.
+4,10,H,18,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,10,H,18,WAIT,rules,0.0,0,Cannot afford 18 (available 2).
+6,10,H,18,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+1,10,H,14,WAIT,rules,0.0,0,Cannot afford 14 (available 9).
+2,10,H,14,WAIT,rules,0.0,0,Cannot afford 14 (available 1).
+3,10,H,14,WAIT,rules,0.0,0,Keeping 87 for the types still missing.
+4,10,H,14,WAIT,rules,0.0,0,cautious: price at 37% of start > 30%.
+5,10,H,14,WAIT,rules,0.0,0,Cannot afford 14 (available 2).
+6,10,H,14,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+1,10,H,10,WAIT,rules,0.0,0,Cannot afford 10 (available 9).
+2,10,H,10,WAIT,rules,0.0,0,Cannot afford 10 (available 1).
+3,10,H,10,BUY,rules,0.0,0,preference: price at 26% of start <= 85% (missing type).
+4,10,H,10,BUY,rules,0.0,0,cautious: price at 26% of start <= 30% (cheap extra).
+5,10,H,10,WAIT,rules,0.0,0,Cannot afford 10 (available 2).
+6,10,H,10,BUY,rules,0.0,0,preference: price at 26% of start <= 55% (missing type).
+1,16,T,78,WAIT,rules,0.0,0,Cannot afford 78 (available 9).
+2,16,T,78,WAIT,rules,0.0,0,Cannot afford 78 (available 1).
+3,16,T,78,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,16,T,78,WAIT,rules,0.0,0,Cannot afford 78 (available 47).
+5,16,T,78,WAIT,rules,0.0,0,Cannot afford 78 (available 2).
+6,16,T,78,WAIT,rules,0.0,0,Cannot afford 78 (available 42).
+1,16,T,70,WAIT,rules,0.0,0,Cannot afford 70 (available 9).
+2,16,T,70,WAIT,rules,0.0,0,Cannot afford 70 (available 1).
+3,16,T,70,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,16,T,70,WAIT,rules,0.0,0,Cannot afford 70 (available 47).
+5,16,T,70,WAIT,rules,0.0,0,Cannot afford 70 (available 2).
+6,16,T,70,WAIT,rules,0.0,0,Cannot afford 70 (available 42).
+1,16,T,62,WAIT,rules,0.0,0,Cannot afford 62 (available 9).
+2,16,T,62,WAIT,rules,0.0,0,Cannot afford 62 (available 1).
+3,16,T,62,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,16,T,62,WAIT,rules,0.0,0,Cannot afford 62 (available 47).
+5,16,T,62,WAIT,rules,0.0,0,Cannot afford 62 (available 2).
+6,16,T,62,WAIT,rules,0.0,0,Cannot afford 62 (available 42).
+1,16,T,54,WAIT,rules,0.0,0,Cannot afford 54 (available 9).
+2,16,T,54,WAIT,rules,0.0,0,Cannot afford 54 (available 1).
+3,16,T,54,WAIT,rules,0.0,0,preference: price at 69% of start > 55%.
+4,16,T,54,WAIT,rules,0.0,0,Cannot afford 54 (available 47).
+5,16,T,54,WAIT,rules,0.0,0,Cannot afford 54 (available 2).
+6,16,T,54,WAIT,rules,0.0,0,Cannot afford 54 (available 42).
+1,16,T,46,WAIT,rules,0.0,0,Cannot afford 46 (available 9).
+2,16,T,46,WAIT,rules,0.0,0,Cannot afford 46 (available 1).
+3,16,T,46,WAIT,rules,0.0,0,preference: price at 59% of start > 55%.
+4,16,T,46,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,16,T,46,WAIT,rules,0.0,0,Cannot afford 46 (available 2).
+6,16,T,46,WAIT,rules,0.0,0,Cannot afford 46 (available 42).
+1,16,T,38,WAIT,rules,0.0,0,Cannot afford 38 (available 9).
+2,16,T,38,WAIT,rules,0.0,0,Cannot afford 38 (available 1).
+3,16,T,38,BUY,rules,0.0,0,preference: price at 49% of start <= 55% (missing type).
+4,16,T,38,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,16,T,38,WAIT,rules,0.0,0,Cannot afford 38 (available 2).
+6,16,T,38,WAIT,rules,0.0,0,Keeping 50 for the types still missing.
+1,5,T,79,WAIT,rules,0.0,0,Cannot afford 79 (available 9).
+2,5,T,79,WAIT,rules,0.0,0,Cannot afford 79 (available 1).
+3,5,T,79,WAIT,rules,0.0,0,Cannot afford 79 (available 52).
+4,5,T,79,WAIT,rules,0.0,0,Cannot afford 79 (available 47).
+5,5,T,79,WAIT,rules,0.0,0,Cannot afford 79 (available 2).
+6,5,T,79,WAIT,rules,0.0,0,Cannot afford 79 (available 42).
+1,5,T,71,WAIT,rules,0.0,0,Cannot afford 71 (available 9).
+2,5,T,71,WAIT,rules,0.0,0,Cannot afford 71 (available 1).
+3,5,T,71,WAIT,rules,0.0,0,Cannot afford 71 (available 52).
+4,5,T,71,WAIT,rules,0.0,0,Cannot afford 71 (available 47).
+5,5,T,71,WAIT,rules,0.0,0,Cannot afford 71 (available 2).
+6,5,T,71,WAIT,rules,0.0,0,Cannot afford 71 (available 42).
+1,5,T,63,WAIT,rules,0.0,0,Cannot afford 63 (available 9).
+2,5,T,63,WAIT,rules,0.0,0,Cannot afford 63 (available 1).
+3,5,T,63,WAIT,rules,0.0,0,Cannot afford 63 (available 52).
+4,5,T,63,WAIT,rules,0.0,0,Cannot afford 63 (available 47).
+5,5,T,63,WAIT,rules,0.0,0,Cannot afford 63 (available 2).
+6,5,T,63,WAIT,rules,0.0,0,Cannot afford 63 (available 42).
+1,5,T,55,WAIT,rules,0.0,0,Cannot afford 55 (available 9).
+2,5,T,55,WAIT,rules,0.0,0,Cannot afford 55 (available 1).
+3,5,T,55,WAIT,rules,0.0,0,Cannot afford 55 (available 52).
+4,5,T,55,WAIT,rules,0.0,0,Cannot afford 55 (available 47).
+5,5,T,55,WAIT,rules,0.0,0,Cannot afford 55 (available 2).
+6,5,T,55,WAIT,rules,0.0,0,Cannot afford 55 (available 42).
+1,5,T,47,WAIT,rules,0.0,0,Cannot afford 47 (available 9).
+2,5,T,47,WAIT,rules,0.0,0,Cannot afford 47 (available 1).
+3,5,T,47,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,5,T,47,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,5,T,47,WAIT,rules,0.0,0,Cannot afford 47 (available 2).
+6,5,T,47,WAIT,rules,0.0,0,Cannot afford 47 (available 42).
+1,5,T,39,WAIT,rules,0.0,0,Cannot afford 39 (available 9).
+2,5,T,39,WAIT,rules,0.0,0,Cannot afford 39 (available 1).
+3,5,T,39,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,5,T,39,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,5,T,39,WAIT,rules,0.0,0,Cannot afford 39 (available 2).
+6,5,T,39,WAIT,rules,0.0,0,Keeping 50 for the types still missing.
+1,5,T,31,WAIT,rules,0.0,0,Cannot afford 31 (available 9).
+2,5,T,31,WAIT,rules,0.0,0,Cannot afford 31 (available 1).
+3,5,T,31,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,5,T,31,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,5,T,31,WAIT,rules,0.0,0,Cannot afford 31 (available 2).
+6,5,T,31,WAIT,rules,0.0,0,Keeping 50 for the types still missing.
+1,5,T,23,WAIT,rules,0.0,0,Cannot afford 23 (available 9).
+2,5,T,23,WAIT,rules,0.0,0,Cannot afford 23 (available 1).
+3,5,T,23,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,5,T,23,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,5,T,23,WAIT,rules,0.0,0,Cannot afford 23 (available 2).
+6,5,T,23,WAIT,rules,0.0,0,Keeping 50 for the types still missing.
+1,5,T,22,WAIT,rules,0.0,0,Cannot afford 22 (available 9).
+2,5,T,22,WAIT,rules,0.0,0,Cannot afford 22 (available 1).
+3,5,T,22,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+4,5,T,22,WAIT,rules,0.0,0,Keeping 32 for the types still missing.
+5,5,T,22,WAIT,rules,0.0,0,Cannot afford 22 (available 2).
+6,5,T,22,WAIT,rules,0.0,0,Keeping 50 for the types still missing.
+1,11,S,60,WAIT,rules,0.0,0,Cannot afford 60 (available 9).
+2,11,S,60,WAIT,rules,0.0,0,Cannot afford 60 (available 1).
+3,11,S,60,WAIT,rules,0.0,0,Cannot afford 60 (available 52).
+4,11,S,60,WAIT,rules,0.0,0,Cannot afford 60 (available 47).
+5,11,S,60,WAIT,rules,0.0,0,Cannot afford 60 (available 2).
+6,11,S,60,WAIT,rules,0.0,0,Cannot afford 60 (available 42).
+1,11,S,54,WAIT,rules,0.0,0,Cannot afford 54 (available 9).
+2,11,S,54,WAIT,rules,0.0,0,Cannot afford 54 (available 1).
+3,11,S,54,WAIT,rules,0.0,0,Cannot afford 54 (available 52).
+4,11,S,54,WAIT,rules,0.0,0,Cannot afford 54 (available 47).
+5,11,S,54,WAIT,rules,0.0,0,Cannot afford 54 (available 2).
+6,11,S,54,WAIT,rules,0.0,0,Cannot afford 54 (available 42).
+1,11,S,48,WAIT,rules,0.0,0,Cannot afford 48 (available 9).
+2,11,S,48,WAIT,rules,0.0,0,Cannot afford 48 (available 1).
+3,11,S,48,WAIT,rules,0.0,0,preference: price at 80% of start > 55%.
+4,11,S,48,WAIT,rules,0.0,0,Cannot afford 48 (available 47).
+5,11,S,48,WAIT,rules,0.0,0,Cannot afford 48 (available 2).
+6,11,S,48,WAIT,rules,0.0,0,Cannot afford 48 (available 42).
+1,11,S,42,WAIT,rules,0.0,0,Cannot afford 42 (available 9).
+2,11,S,42,WAIT,rules,0.0,0,Cannot afford 42 (available 1).
+3,11,S,42,WAIT,rules,0.0,0,preference: price at 70% of start > 55%.
+4,11,S,42,WAIT,rules,0.0,0,cautious: price at 70% of start > 55%.
+5,11,S,42,WAIT,rules,0.0,0,Cannot afford 42 (available 2).
+6,11,S,42,WAIT,rules,0.0,0,Keeping 18 for the types still missing.
+1,11,S,36,WAIT,rules,0.0,0,Cannot afford 36 (available 9).
+2,11,S,36,WAIT,rules,0.0,0,Cannot afford 36 (available 1).
+3,11,S,36,WAIT,rules,0.0,0,preference: price at 60% of start > 55%.
+4,11,S,36,WAIT,rules,0.0,0,cautious: price at 60% of start > 55%.
+5,11,S,36,WAIT,rules,0.0,0,Cannot afford 36 (available 2).
+6,11,S,36,WAIT,rules,0.0,0,Keeping 18 for the types still missing.
+1,11,S,30,WAIT,rules,0.0,0,Cannot afford 30 (available 9).
+2,11,S,30,WAIT,rules,0.0,0,Cannot afford 30 (available 1).
+3,11,S,30,BUY,rules,0.0,0,preference: price at 50% of start <= 55% (missing type).
+4,11,S,30,BUY,rules,0.0,0,cautious: price at 50% of start <= 55% (missing type).
+5,11,S,30,WAIT,rules,0.0,0,Cannot afford 30 (available 2).
+6,11,S,30,WAIT,rules,0.0,0,Keeping 18 for the types still missing.
+1,17,S,59,WAIT,rules,0.0,0,Cannot afford 59 (available 9).
+2,17,S,59,WAIT,rules,0.0,0,Cannot afford 59 (available 1).
+3,17,S,59,WAIT,rules,0.0,0,Cannot afford 59 (available 52).
+4,17,S,59,WAIT,rules,0.0,0,Cannot afford 59 (available 17).
+5,17,S,59,WAIT,rules,0.0,0,Cannot afford 59 (available 2).
+6,17,S,59,WAIT,rules,0.0,0,Cannot afford 59 (available 42).
+1,17,S,53,WAIT,rules,0.0,0,Cannot afford 53 (available 9).
+2,17,S,53,WAIT,rules,0.0,0,Cannot afford 53 (available 1).
+3,17,S,53,WAIT,rules,0.0,0,Cannot afford 53 (available 52).
+4,17,S,53,WAIT,rules,0.0,0,Cannot afford 53 (available 17).
+5,17,S,53,WAIT,rules,0.0,0,Cannot afford 53 (available 2).
+6,17,S,53,WAIT,rules,0.0,0,Cannot afford 53 (available 42).
+1,17,S,47,WAIT,rules,0.0,0,Cannot afford 47 (available 9).
+2,17,S,47,WAIT,rules,0.0,0,Cannot afford 47 (available 1).
+3,17,S,47,WAIT,rules,0.0,0,preference: price at 80% of start > 55%.
+4,17,S,47,WAIT,rules,0.0,0,Cannot afford 47 (available 17).
+5,17,S,47,WAIT,rules,0.0,0,Cannot afford 47 (available 2).
+6,17,S,47,WAIT,rules,0.0,0,Cannot afford 47 (available 42).
+1,17,S,41,WAIT,rules,0.0,0,Cannot afford 41 (available 9).
+2,17,S,41,WAIT,rules,0.0,0,Cannot afford 41 (available 1).
+3,17,S,41,WAIT,rules,0.0,0,preference: price at 69% of start > 55%.
+4,17,S,41,WAIT,rules,0.0,0,Cannot afford 41 (available 17).
+5,17,S,41,WAIT,rules,0.0,0,Cannot afford 41 (available 2).
+6,17,S,41,WAIT,rules,0.0,0,Keeping 18 for the types still missing.
+1,17,S,35,WAIT,rules,0.0,0,Cannot afford 35 (available 9).
+2,17,S,35,WAIT,rules,0.0,0,Cannot afford 35 (available 1).
+3,17,S,35,WAIT,rules,0.0,0,preference: price at 59% of start > 55%.
+4,17,S,35,WAIT,rules,0.0,0,Cannot afford 35 (available 17).
+5,17,S,35,WAIT,rules,0.0,0,Cannot afford 35 (available 2).
+6,17,S,35,WAIT,rules,0.0,0,Keeping 18 for the types still missing.
+1,17,S,29,WAIT,rules,0.0,0,Cannot afford 29 (available 9).
+2,17,S,29,WAIT,rules,0.0,0,Cannot afford 29 (available 1).
+3,17,S,29,BUY,rules,0.0,0,preference: price at 49% of start <= 55% (missing type).
+4,17,S,29,WAIT,rules,0.0,0,Cannot afford 29 (available 17).
+5,17,S,29,WAIT,rules,0.0,0,Cannot afford 29 (available 2).
+6,17,S,29,WAIT,rules,0.0,0,Keeping 18 for the types still missing.
+1,6,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 9).
+2,6,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 1).
+3,6,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 23).
+4,6,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 17).
+5,6,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 2).
+6,6,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 42).
+1,6,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 9).
+2,6,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 1).
+3,6,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 23).
+4,6,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 17).
+5,6,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 2).
+6,6,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 42).
+1,6,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 9).
+2,6,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 1).
+3,6,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 23).
+4,6,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 17).
+5,6,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 2).
+6,6,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 42).
+1,6,S,40,WAIT,rules,0.0,0,Cannot afford 40 (available 9).
+2,6,S,40,WAIT,rules,0.0,0,Cannot afford 40 (available 1).
+3,6,S,40,WAIT,rules,0.0,0,Cannot afford 40 (available 23).
+4,6,S,40,WAIT,rules,0.0,0,Cannot afford 40 (available 17).
+5,6,S,40,WAIT,rules,0.0,0,Cannot afford 40 (available 2).
+6,6,S,40,WAIT,rules,0.0,0,Keeping 18 for the types still missing.
+1,6,S,34,WAIT,rules,0.0,0,Cannot afford 34 (available 9).
+2,6,S,34,WAIT,rules,0.0,0,Cannot afford 34 (available 1).
+3,6,S,34,WAIT,rules,0.0,0,Cannot afford 34 (available 23).
+4,6,S,34,WAIT,rules,0.0,0,Cannot afford 34 (available 17).
+5,6,S,34,WAIT,rules,0.0,0,Cannot afford 34 (available 2).
+6,6,S,34,WAIT,rules,0.0,0,Keeping 18 for the types still missing.
+1,6,S,28,WAIT,rules,0.0,0,Cannot afford 28 (available 9).
+2,6,S,28,WAIT,rules,0.0,0,Cannot afford 28 (available 1).
+3,6,S,28,WAIT,rules,0.0,0,Cannot afford 28 (available 23).
+4,6,S,28,WAIT,rules,0.0,0,Cannot afford 28 (available 17).
+5,6,S,28,WAIT,rules,0.0,0,Cannot afford 28 (available 2).
+6,6,S,28,WAIT,rules,0.0,0,Keeping 18 for the types still missing.
+1,6,S,22,WAIT,rules,0.0,0,Cannot afford 22 (available 9).
+2,6,S,22,WAIT,rules,0.0,0,Cannot afford 22 (available 1).
+3,6,S,22,WAIT,rules,0.0,0,preference: price at 38% of start > 25%.
+4,6,S,22,WAIT,rules,0.0,0,Cannot afford 22 (available 17).
+5,6,S,22,WAIT,rules,0.0,0,Cannot afford 22 (available 2).
+6,6,S,22,BUY,rules,0.0,0,preference: price at 38% of start <= 55% (missing type).
+1,12,S,64,WAIT,rules,0.0,0,Cannot afford 64 (available 9).
+2,12,S,64,WAIT,rules,0.0,0,Cannot afford 64 (available 1).
+3,12,S,64,WAIT,rules,0.0,0,Cannot afford 64 (available 23).
+4,12,S,64,WAIT,rules,0.0,0,Cannot afford 64 (available 17).
+5,12,S,64,WAIT,rules,0.0,0,Cannot afford 64 (available 2).
+6,12,S,64,WAIT,rules,0.0,0,Cannot afford 64 (available 20).
+1,12,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 9).
+2,12,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 1).
+3,12,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 23).
+4,12,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 17).
+5,12,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 2).
+6,12,S,58,WAIT,rules,0.0,0,Cannot afford 58 (available 20).
+1,12,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 9).
+2,12,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 1).
+3,12,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 23).
+4,12,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 17).
+5,12,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 2).
+6,12,S,52,WAIT,rules,0.0,0,Cannot afford 52 (available 20).
+1,12,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 9).
+2,12,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 1).
+3,12,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 23).
+4,12,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 17).
+5,12,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 2).
+6,12,S,46,WAIT,rules,0.0,0,Cannot afford 46 (available 20).
+1,12,S,40,WAIT,rules,0.0,0,Cannot afford 40 (available 9).
+2,12,S,40,WAIT,rules,0.0,0,Cannot afford 40 (available 1).
+3,12,S,40,WAIT,rules,0.0,0,Cannot afford 40 (available 23).
+4,12,S,40,WAIT,rules,0.0,0,Cannot afford 40 (available 17).
+5,12,S,40,WAIT,rules,0.0,0,Cannot afford 40 (available 2).
+6,12,S,40,WAIT,rules,0.0,0,Cannot afford 40 (available 20).
+1,12,S,34,WAIT,rules,0.0,0,Cannot afford 34 (available 9).
+2,12,S,34,WAIT,rules,0.0,0,Cannot afford 34 (available 1).
+3,12,S,34,WAIT,rules,0.0,0,Cannot afford 34 (available 23).
+4,12,S,34,WAIT,rules,0.0,0,Cannot afford 34 (available 17).
+5,12,S,34,WAIT,rules,0.0,0,Cannot afford 34 (available 2).
+6,12,S,34,WAIT,rules,0.0,0,Cannot afford 34 (available 20).
+1,12,S,28,WAIT,rules,0.0,0,Cannot afford 28 (available 9).
+2,12,S,28,WAIT,rules,0.0,0,Cannot afford 28 (available 1).
+3,12,S,28,WAIT,rules,0.0,0,Cannot afford 28 (available 23).
+4,12,S,28,WAIT,rules,0.0,0,Cannot afford 28 (available 17).
+5,12,S,28,WAIT,rules,0.0,0,Cannot afford 28 (available 2).
+6,12,S,28,WAIT,rules,0.0,0,Cannot afford 28 (available 20).
+1,12,S,22,WAIT,rules,0.0,0,Cannot afford 22 (available 9).
+2,12,S,22,WAIT,rules,0.0,0,Cannot afford 22 (available 1).
+3,12,S,22,WAIT,rules,0.0,0,preference: price at 34% of start > 25%.
+4,12,S,22,WAIT,rules,0.0,0,Cannot afford 22 (available 17).
+5,12,S,22,WAIT,rules,0.0,0,Cannot afford 22 (available 2).
+6,12,S,22,WAIT,rules,0.0,0,Cannot afford 22 (available 20).
+1,12,S,17,WAIT,rules,0.0,0,Cannot afford 17 (available 9).
+2,12,S,17,WAIT,rules,0.0,0,Cannot afford 17 (available 1).
+3,12,S,17,WAIT,rules,0.0,0,preference: price at 27% of start > 25%.
+4,12,S,17,BUY,rules,0.0,0,cautious: price at 27% of start <= 30% (cheap extra).
+5,12,S,17,WAIT,rules,0.0,0,Cannot afford 17 (available 2).
+6,12,S,17,WAIT,rules,0.0,0,Keeping 18 for the types still missing.
+1,18,T,76,WAIT,rules,0.0,0,Cannot afford 76 (available 9).
+2,18,T,76,WAIT,rules,0.0,0,Cannot afford 76 (available 1).
+3,18,T,76,WAIT,rules,0.0,0,Cannot afford 76 (available 23).
+4,18,T,76,WAIT,rules,0.0,0,Cannot afford 76 (available 0).
+5,18,T,76,WAIT,rules,0.0,0,Cannot afford 76 (available 2).
+6,18,T,76,WAIT,rules,0.0,0,Cannot afford 76 (available 20).
+1,18,T,68,WAIT,rules,0.0,0,Cannot afford 68 (available 9).
+2,18,T,68,WAIT,rules,0.0,0,Cannot afford 68 (available 1).
+3,18,T,68,WAIT,rules,0.0,0,Cannot afford 68 (available 23).
+4,18,T,68,WAIT,rules,0.0,0,Cannot afford 68 (available 0).
+5,18,T,68,WAIT,rules,0.0,0,Cannot afford 68 (available 2).
+6,18,T,68,WAIT,rules,0.0,0,Cannot afford 68 (available 20).
+1,18,T,60,WAIT,rules,0.0,0,Cannot afford 60 (available 9).
+2,18,T,60,WAIT,rules,0.0,0,Cannot afford 60 (available 1).
+3,18,T,60,WAIT,rules,0.0,0,Cannot afford 60 (available 23).
+4,18,T,60,WAIT,rules,0.0,0,Cannot afford 60 (available 0).
+5,18,T,60,WAIT,rules,0.0,0,Cannot afford 60 (available 2).
+6,18,T,60,WAIT,rules,0.0,0,Cannot afford 60 (available 20).
+1,18,T,52,WAIT,rules,0.0,0,Cannot afford 52 (available 9).
+2,18,T,52,WAIT,rules,0.0,0,Cannot afford 52 (available 1).
+3,18,T,52,WAIT,rules,0.0,0,Cannot afford 52 (available 23).
+4,18,T,52,WAIT,rules,0.0,0,Cannot afford 52 (available 0).
+5,18,T,52,WAIT,rules,0.0,0,Cannot afford 52 (available 2).
+6,18,T,52,WAIT,rules,0.0,0,Cannot afford 52 (available 20).
+1,18,T,44,WAIT,rules,0.0,0,Cannot afford 44 (available 9).
+2,18,T,44,WAIT,rules,0.0,0,Cannot afford 44 (available 1).
+3,18,T,44,WAIT,rules,0.0,0,Cannot afford 44 (available 23).
+4,18,T,44,WAIT,rules,0.0,0,Cannot afford 44 (available 0).
+5,18,T,44,WAIT,rules,0.0,0,Cannot afford 44 (available 2).
+6,18,T,44,WAIT,rules,0.0,0,Cannot afford 44 (available 20).
+1,18,T,36,WAIT,rules,0.0,0,Cannot afford 36 (available 9).
+2,18,T,36,WAIT,rules,0.0,0,Cannot afford 36 (available 1).
+3,18,T,36,WAIT,rules,0.0,0,Cannot afford 36 (available 23).
+4,18,T,36,WAIT,rules,0.0,0,Cannot afford 36 (available 0).
+5,18,T,36,WAIT,rules,0.0,0,Cannot afford 36 (available 2).
+6,18,T,36,WAIT,rules,0.0,0,Cannot afford 36 (available 20).
+1,18,T,28,WAIT,rules,0.0,0,Cannot afford 28 (available 9).
+2,18,T,28,WAIT,rules,0.0,0,Cannot afford 28 (available 1).
+3,18,T,28,WAIT,rules,0.0,0,Cannot afford 28 (available 23).
+4,18,T,28,WAIT,rules,0.0,0,Cannot afford 28 (available 0).
+5,18,T,28,WAIT,rules,0.0,0,Cannot afford 28 (available 2).
+6,18,T,28,WAIT,rules,0.0,0,Cannot afford 28 (available 20).
+1,18,T,21,WAIT,rules,0.0,0,Cannot afford 21 (available 9).
+2,18,T,21,WAIT,rules,0.0,0,Cannot afford 21 (available 1).
+3,18,T,21,WAIT,rules,0.0,0,preference: price at 28% of start > 25%.
+4,18,T,21,WAIT,rules,0.0,0,Cannot afford 21 (available 0).
+5,18,T,21,WAIT,rules,0.0,0,Cannot afford 21 (available 2).
+6,18,T,21,WAIT,rules,0.0,0,Cannot afford 21 (available 20).
+1,19,T,74,WAIT,rules,0.0,0,Cannot afford 74 (available 9).
+2,19,T,74,WAIT,rules,0.0,0,Cannot afford 74 (available 1).
+3,19,T,74,WAIT,rules,0.0,0,Cannot afford 74 (available 23).
+4,19,T,74,WAIT,rules,0.0,0,Cannot afford 74 (available 0).
+5,19,T,74,WAIT,rules,0.0,0,Cannot afford 74 (available 2).
+6,19,T,74,WAIT,rules,0.0,0,Cannot afford 74 (available 20).
+1,19,T,67,WAIT,rules,0.0,0,Cannot afford 67 (available 9).
+2,19,T,67,WAIT,rules,0.0,0,Cannot afford 67 (available 1).
+3,19,T,67,WAIT,rules,0.0,0,Cannot afford 67 (available 23).
+4,19,T,67,WAIT,rules,0.0,0,Cannot afford 67 (available 0).
+5,19,T,67,WAIT,rules,0.0,0,Cannot afford 67 (available 2).
+6,19,T,67,WAIT,rules,0.0,0,Cannot afford 67 (available 20).
+1,19,T,60,WAIT,rules,0.0,0,Cannot afford 60 (available 9).
+2,19,T,60,WAIT,rules,0.0,0,Cannot afford 60 (available 1).
+3,19,T,60,WAIT,rules,0.0,0,Cannot afford 60 (available 23).
+4,19,T,60,WAIT,rules,0.0,0,Cannot afford 60 (available 0).
+5,19,T,60,WAIT,rules,0.0,0,Cannot afford 60 (available 2).
+6,19,T,60,WAIT,rules,0.0,0,Cannot afford 60 (available 20).
+1,19,T,53,WAIT,rules,0.0,0,Cannot afford 53 (available 9).
+2,19,T,53,WAIT,rules,0.0,0,Cannot afford 53 (available 1).
+3,19,T,53,WAIT,rules,0.0,0,Cannot afford 53 (available 23).
+4,19,T,53,WAIT,rules,0.0,0,Cannot afford 53 (available 0).
+5,19,T,53,WAIT,rules,0.0,0,Cannot afford 53 (available 2).
+6,19,T,53,WAIT,rules,0.0,0,Cannot afford 53 (available 20).
+1,19,T,46,WAIT,rules,0.0,0,Cannot afford 46 (available 9).
+2,19,T,46,WAIT,rules,0.0,0,Cannot afford 46 (available 1).
+3,19,T,46,WAIT,rules,0.0,0,Cannot afford 46 (available 23).
+4,19,T,46,WAIT,rules,0.0,0,Cannot afford 46 (available 0).
+5,19,T,46,WAIT,rules,0.0,0,Cannot afford 46 (available 2).
+6,19,T,46,WAIT,rules,0.0,0,Cannot afford 46 (available 20).
+1,19,T,39,WAIT,rules,0.0,0,Cannot afford 39 (available 9).
+2,19,T,39,WAIT,rules,0.0,0,Cannot afford 39 (available 1).
+3,19,T,39,WAIT,rules,0.0,0,Cannot afford 39 (available 23).
+4,19,T,39,WAIT,rules,0.0,0,Cannot afford 39 (available 0).
+5,19,T,39,WAIT,rules,0.0,0,Cannot afford 39 (available 2).
+6,19,T,39,WAIT,rules,0.0,0,Cannot afford 39 (available 20).
+1,19,T,32,WAIT,rules,0.0,0,Cannot afford 32 (available 9).
+2,19,T,32,WAIT,rules,0.0,0,Cannot afford 32 (available 1).
+3,19,T,32,WAIT,rules,0.0,0,Cannot afford 32 (available 23).
+4,19,T,32,WAIT,rules,0.0,0,Cannot afford 32 (available 0).
+5,19,T,32,WAIT,rules,0.0,0,Cannot afford 32 (available 2).
+6,19,T,32,WAIT,rules,0.0,0,Cannot afford 32 (available 20).
+1,19,T,25,WAIT,rules,0.0,0,Cannot afford 25 (available 9).
+2,19,T,25,WAIT,rules,0.0,0,Cannot afford 25 (available 1).
+3,19,T,25,WAIT,rules,0.0,0,Cannot afford 25 (available 23).
+4,19,T,25,WAIT,rules,0.0,0,Cannot afford 25 (available 0).
+5,19,T,25,WAIT,rules,0.0,0,Cannot afford 25 (available 2).
+6,19,T,25,WAIT,rules,0.0,0,Cannot afford 25 (available 20).
+1,19,T,19,WAIT,rules,0.0,0,Cannot afford 19 (available 9).
+2,19,T,19,WAIT,rules,0.0,0,Cannot afford 19 (available 1).
+3,19,T,19,WAIT,rules,0.0,0,preference: price at 26% of start > 25%.
+4,19,T,19,WAIT,rules,0.0,0,Cannot afford 19 (available 0).
+5,19,T,19,WAIT,rules,0.0,0,Cannot afford 19 (available 2).
+6,19,T,19,WAIT,rules,0.0,0,Keeping 18 for the types still missing.
+1,20,H,44,WAIT,rules,0.0,0,Cannot afford 44 (available 9).
+2,20,H,44,WAIT,rules,0.0,0,Cannot afford 44 (available 1).
+3,20,H,44,WAIT,rules,0.0,0,Cannot afford 44 (available 23).
+4,20,H,44,WAIT,rules,0.0,0,Cannot afford 44 (available 0).
+5,20,H,44,WAIT,rules,0.0,0,Cannot afford 44 (available 2).
+6,20,H,44,WAIT,rules,0.0,0,Cannot afford 44 (available 20).
+1,20,H,40,WAIT,rules,0.0,0,Cannot afford 40 (available 9).
+2,20,H,40,WAIT,rules,0.0,0,Cannot afford 40 (available 1).
+3,20,H,40,WAIT,rules,0.0,0,Cannot afford 40 (available 23).
+4,20,H,40,WAIT,rules,0.0,0,Cannot afford 40 (available 0).
+5,20,H,40,WAIT,rules,0.0,0,Cannot afford 40 (available 2).
+6,20,H,40,WAIT,rules,0.0,0,Cannot afford 40 (available 20).
+1,20,H,36,WAIT,rules,0.0,0,Cannot afford 36 (available 9).
+2,20,H,36,WAIT,rules,0.0,0,Cannot afford 36 (available 1).
+3,20,H,36,WAIT,rules,0.0,0,Cannot afford 36 (available 23).
+4,20,H,36,WAIT,rules,0.0,0,Cannot afford 36 (available 0).
+5,20,H,36,WAIT,rules,0.0,0,Cannot afford 36 (available 2).
+6,20,H,36,WAIT,rules,0.0,0,Cannot afford 36 (available 20).
+1,20,H,32,WAIT,rules,0.0,0,Cannot afford 32 (available 9).
+2,20,H,32,WAIT,rules,0.0,0,Cannot afford 32 (available 1).
+3,20,H,32,WAIT,rules,0.0,0,Cannot afford 32 (available 23).
+4,20,H,32,WAIT,rules,0.0,0,Cannot afford 32 (available 0).
+5,20,H,32,WAIT,rules,0.0,0,Cannot afford 32 (available 2).
+6,20,H,32,WAIT,rules,0.0,0,Cannot afford 32 (available 20).
+1,20,H,28,WAIT,rules,0.0,0,Cannot afford 28 (available 9).
+2,20,H,28,WAIT,rules,0.0,0,Cannot afford 28 (available 1).
+3,20,H,28,WAIT,rules,0.0,0,Cannot afford 28 (available 23).
+4,20,H,28,WAIT,rules,0.0,0,Cannot afford 28 (available 0).
+5,20,H,28,WAIT,rules,0.0,0,Cannot afford 28 (available 2).
+6,20,H,28,WAIT,rules,0.0,0,Cannot afford 28 (available 20).
+1,20,H,24,WAIT,rules,0.0,0,Cannot afford 24 (available 9).
+2,20,H,24,WAIT,rules,0.0,0,Cannot afford 24 (available 1).
+3,20,H,24,WAIT,rules,0.0,0,Cannot afford 24 (available 23).
+4,20,H,24,WAIT,rules,0.0,0,Cannot afford 24 (available 0).
+5,20,H,24,WAIT,rules,0.0,0,Cannot afford 24 (available 2).
+6,20,H,24,WAIT,rules,0.0,0,Cannot afford 24 (available 20).
+1,20,H,20,WAIT,rules,0.0,0,Cannot afford 20 (available 9).
+2,20,H,20,WAIT,rules,0.0,0,Cannot afford 20 (available 1).
+3,20,H,20,BUY,rules,0.0,0,preference: price at 45% of start <= 85% (favourite fish).
+4,20,H,20,WAIT,rules,0.0,0,Cannot afford 20 (available 0).
+5,20,H,20,WAIT,rules,0.0,0,Cannot afford 20 (available 2).
+6,20,H,20,BUY,rules,0.0,0,preference: price at 45% of start <= 55% (missing type).
